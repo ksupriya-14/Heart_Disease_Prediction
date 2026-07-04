@@ -1,0 +1,128 @@
+2026-07-04 22:20:44,286 | INFO | train.py | main | ======================================================================
+2026-07-04 22:20:44,289 | INFO | train.py | main | Heart Disease Prediction Training Started
+2026-07-04 22:20:44,290 | INFO | train.py | main | ======================================================================
+2026-07-04 22:20:44,290 | INFO | data_loader.py | load_data | Loading dataset...
+2026-07-04 22:20:44,313 | INFO | data_loader.py | load_data | Dataset loaded successfully.
+2026-07-04 22:20:44,314 | INFO | data_loader.py | load_data | Shape: (303, 14)
+2026-07-04 22:20:44,322 | INFO | data_loader.py | load_data | Converted all columns to numeric.
+2026-07-04 22:20:44,322 | INFO | data_preprocessing.py | preprocess | ============================================================
+2026-07-04 22:20:44,323 | INFO | data_preprocessing.py | preprocess | Starting Data Preprocessing
+2026-07-04 22:20:44,323 | INFO | data_preprocessing.py | preprocess | ============================================================
+2026-07-04 22:20:44,324 | INFO | data_preprocessing.py | preprocess | Dataset Shape : (303, 14)
+2026-07-04 22:20:44,354 | INFO | data_preprocessing.py | preprocess | No duplicate rows found.
+2026-07-04 22:20:44,357 | INFO | data_preprocessing.py | preprocess | Checking missing values...
+2026-07-04 22:20:44,368 | INFO | data_preprocessing.py | preprocess | 
+age         0
+sex         0
+cp          0
+trestbps    0
+chol        0
+fbs         0
+restecg     0
+thalach     0
+exang       0
+oldpeak     0
+slope       0
+ca          4
+thal        2
+target      0
+dtype: int64
+2026-07-04 22:20:44,381 | INFO | data_preprocessing.py | preprocess | Handling missing values using Median...
+2026-07-04 22:20:44,410 | INFO | data_preprocessing.py | preprocess | Missing values handled successfully.
+2026-07-04 22:20:44,412 | INFO | data_preprocessing.py | preprocess | Converting target into binary class...
+2026-07-04 22:20:44,413 | INFO | data_preprocessing.py | preprocess | Target conversion completed.
+2026-07-04 22:20:44,427 | INFO | data_preprocessing.py | preprocess | Features Shape : (303, 13)
+2026-07-04 22:20:44,427 | INFO | data_preprocessing.py | preprocess | Target Shape   : (303,)
+2026-07-04 22:20:44,429 | INFO | data_preprocessing.py | preprocess | Splitting dataset...
+2026-07-04 22:20:44,455 | INFO | data_preprocessing.py | preprocess | Training Samples : 242
+2026-07-04 22:20:44,456 | INFO | data_preprocessing.py | preprocess | Testing Samples  : 61
+2026-07-04 22:20:44,457 | INFO | data_preprocessing.py | preprocess | Scaling features...
+2026-07-04 22:20:44,470 | INFO | data_preprocessing.py | preprocess | Feature scaling completed.
+2026-07-04 22:20:44,479 | INFO | utils.py | save_object | Object saved at C:\Users\Supriya\OneDrive\Desktop\heart disease prediction\models\scaler.pkl
+2026-07-04 22:20:44,482 | INFO | data_preprocessing.py | preprocess | Scaler saved at C:\Users\Supriya\OneDrive\Desktop\heart disease prediction\models\scaler.pkl
+2026-07-04 22:20:44,484 | INFO | data_preprocessing.py | preprocess | ============================================================
+2026-07-04 22:20:44,485 | INFO | data_preprocessing.py | preprocess | Data Preprocessing Completed Successfully
+2026-07-04 22:20:44,487 | INFO | data_preprocessing.py | preprocess | ============================================================
+2026-07-04 22:20:44,496 | INFO | model.py | __init__ | All models initialized successfully.
+2026-07-04 22:20:44,499 | INFO | hyperparameter.py | __init__ | Hyperparameter grids initialized successfully.
+2026-07-04 22:20:44,500 | INFO | evaluate.py | __init__ | Model Evaluator Initialized.
+2026-07-04 22:20:44,502 | INFO | train.py | main | 
+Training Logistic Regression
+2026-07-04 22:21:21,081 | INFO | train.py | main | Best Parameters : {'C': 0.01, 'solver': 'lbfgs'}
+2026-07-04 22:21:21,093 | INFO | evaluate.py | evaluate | Evaluating LogisticRegression
+2026-07-04 22:21:21,301 | INFO | evaluate.py | evaluate | LogisticRegression evaluated successfully.
+2026-07-04 22:21:21,302 | INFO | train.py | main | Logistic Regression Accuracy : 0.8852
+2026-07-04 22:21:21,303 | INFO | train.py | main | 
+Training Decision Tree
+2026-07-04 22:21:22,795 | INFO | train.py | main | Best Parameters : {'criterion': 'gini', 'max_depth': None, 'min_samples_split': 10}
+2026-07-04 22:21:22,796 | INFO | evaluate.py | evaluate | Evaluating DecisionTreeClassifier
+2026-07-04 22:21:22,853 | INFO | evaluate.py | evaluate | DecisionTreeClassifier evaluated successfully.
+2026-07-04 22:21:22,853 | INFO | train.py | main | Decision Tree Accuracy : 0.7377
+2026-07-04 22:21:22,854 | INFO | train.py | main | 
+Training Random Forest
+2026-07-04 22:21:55,242 | INFO | train.py | main | Best Parameters : {'max_depth': None, 'min_samples_leaf': 1, 'min_samples_split': 5, 'n_estimators': 100}
+2026-07-04 22:21:55,243 | INFO | evaluate.py | evaluate | Evaluating RandomForestClassifier
+2026-07-04 22:21:55,326 | INFO | evaluate.py | evaluate | RandomForestClassifier evaluated successfully.
+2026-07-04 22:21:55,327 | INFO | train.py | main | Random Forest Accuracy : 0.8852
+2026-07-04 22:21:55,327 | INFO | train.py | main | 
+Training Gradient Boosting
+2026-07-04 22:22:02,560 | INFO | train.py | main | Best Parameters : {'learning_rate': 0.01, 'max_depth': 3, 'n_estimators': 200}
+2026-07-04 22:22:02,561 | INFO | evaluate.py | evaluate | Evaluating GradientBoostingClassifier
+2026-07-04 22:22:02,615 | INFO | evaluate.py | evaluate | GradientBoostingClassifier evaluated successfully.
+2026-07-04 22:22:02,617 | INFO | train.py | main | Gradient Boosting Accuracy : 0.8525
+2026-07-04 22:22:02,618 | INFO | train.py | main | 
+Training AdaBoost
+2026-07-04 22:22:09,130 | INFO | train.py | main | Best Parameters : {'learning_rate': 0.1, 'n_estimators': 100}
+2026-07-04 22:22:09,130 | INFO | evaluate.py | evaluate | Evaluating AdaBoostClassifier
+2026-07-04 22:22:09,234 | INFO | evaluate.py | evaluate | AdaBoostClassifier evaluated successfully.
+2026-07-04 22:22:09,235 | INFO | train.py | main | AdaBoost Accuracy : 0.8852
+2026-07-04 22:22:09,235 | INFO | train.py | main | 
+Training Extra Trees
+2026-07-04 22:22:12,933 | INFO | train.py | main | Best Parameters : {'max_depth': 10, 'n_estimators': 100}
+2026-07-04 22:22:12,933 | INFO | evaluate.py | evaluate | Evaluating ExtraTreesClassifier
+2026-07-04 22:22:13,018 | INFO | evaluate.py | evaluate | ExtraTreesClassifier evaluated successfully.
+2026-07-04 22:22:13,019 | INFO | train.py | main | Extra Trees Accuracy : 0.8525
+2026-07-04 22:22:13,020 | INFO | train.py | main | 
+Training Support Vector Machine
+2026-07-04 22:22:13,765 | INFO | train.py | main | Best Parameters : {'C': 0.1, 'gamma': 'scale', 'kernel': 'rbf'}
+2026-07-04 22:22:13,767 | INFO | evaluate.py | evaluate | Evaluating SVC
+2026-07-04 22:22:13,835 | INFO | evaluate.py | evaluate | SVC evaluated successfully.
+2026-07-04 22:22:13,836 | INFO | train.py | main | Support Vector Machine Accuracy : 0.8852
+2026-07-04 22:22:13,836 | INFO | train.py | main | 
+Training K Nearest Neighbors
+2026-07-04 22:22:14,196 | INFO | train.py | main | Best Parameters : {'metric': 'euclidean', 'n_neighbors': 5, 'weights': 'uniform'}
+2026-07-04 22:22:14,198 | INFO | evaluate.py | evaluate | Evaluating KNeighborsClassifier
+2026-07-04 22:22:14,318 | INFO | evaluate.py | evaluate | KNeighborsClassifier evaluated successfully.
+2026-07-04 22:22:14,319 | INFO | train.py | main | K Nearest Neighbors Accuracy : 0.8852
+2026-07-04 22:22:14,319 | INFO | train.py | main | 
+Training Naive Bayes
+2026-07-04 22:22:14,436 | INFO | train.py | main | Best Parameters : {'var_smoothing': 1e-09}
+2026-07-04 22:22:14,437 | INFO | evaluate.py | evaluate | Evaluating GaussianNB
+2026-07-04 22:22:14,503 | INFO | evaluate.py | evaluate | GaussianNB evaluated successfully.
+2026-07-04 22:22:14,503 | INFO | train.py | main | Naive Bayes Accuracy : 0.8689
+2026-07-04 22:22:14,505 | INFO | train.py | main | 
+Training XGBoost
+2026-07-04 22:22:20,714 | INFO | train.py | main | Best Parameters : {'learning_rate': 0.01, 'max_depth': 3, 'n_estimators': 200, 'subsample': 1.0}
+2026-07-04 22:22:20,715 | INFO | evaluate.py | evaluate | Evaluating XGBClassifier
+2026-07-04 22:22:20,821 | INFO | evaluate.py | evaluate | XGBClassifier evaluated successfully.
+2026-07-04 22:22:20,822 | INFO | train.py | main | XGBoost Accuracy : 0.8852
+2026-07-04 22:22:20,823 | INFO | train.py | main | 
+Training CatBoost
+2026-07-04 22:22:39,673 | INFO | train.py | main | Best Parameters : {'depth': 8, 'iterations': 100, 'learning_rate': 0.1}
+2026-07-04 22:22:39,674 | INFO | evaluate.py | evaluate | Evaluating CatBoostClassifier
+2026-07-04 22:22:39,766 | INFO | evaluate.py | evaluate | CatBoostClassifier evaluated successfully.
+2026-07-04 22:22:39,766 | INFO | train.py | main | CatBoost Accuracy : 0.8689
+2026-07-04 22:22:39,768 | INFO | train.py | main | 
+Training LightGBM
+2026-07-04 22:23:13,265 | INFO | train.py | main | Best Parameters : {'learning_rate': 0.01, 'max_depth': -1, 'n_estimators': 200}
+2026-07-04 22:23:13,266 | INFO | evaluate.py | evaluate | Evaluating LGBMClassifier
+2026-07-04 22:23:13,400 | INFO | evaluate.py | evaluate | LGBMClassifier evaluated successfully.
+2026-07-04 22:23:13,401 | INFO | train.py | main | LightGBM Accuracy : 0.8852
+2026-07-04 22:23:13,434 | INFO | save_model.py | save_model | Model saved successfully at C:\Users\Supriya\OneDrive\Desktop\heart disease prediction\models\best_model.pkl
+2026-07-04 22:23:13,435 | INFO | train.py | main | 
+Best Model : Logistic Regression
+2026-07-04 22:23:13,436 | INFO | train.py | main | Best Accuracy : 0.8852
+2026-07-04 22:23:13,704 | INFO | train.py | main | Comparison report saved.
+2026-07-04 22:23:13,705 | INFO | train.py | main | ======================================================================
+2026-07-04 22:23:13,706 | INFO | train.py | main | Training Completed Successfully
+2026-07-04 22:23:13,707 | INFO | train.py | main | ======================================================================

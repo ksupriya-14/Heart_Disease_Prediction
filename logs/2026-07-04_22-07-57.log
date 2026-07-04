@@ -1,0 +1,4 @@
+2026-07-04 22:07:57,183 | INFO | data_loader.py | load_data | Loading dataset...
+2026-07-04 22:07:57,218 | INFO | data_loader.py | load_data | Dataset loaded successfully.
+2026-07-04 22:07:57,222 | INFO | data_loader.py | load_data | Shape: (303, 14)
+2026-07-04 22:07:57,222 | INFO | data_loader.py | load_data | Converted all columns to numeric.
